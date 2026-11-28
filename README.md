@@ -1,4 +1,4 @@
-# Hi, I'm Wissal! 👋
+# Hi, I'm Wissal! 
 
 ### Mathematics Student | Data Analysis | Scientific Computing
 
@@ -6,15 +6,15 @@ Welcome to my GitHub portfolio!
 
 I'm a mathematics student at the University of Science and Technology Houari Boumediene (USTHB), interested in programming, data analysis, and scientific applications of mathematics.
 
-## 🔬 About Me
+##  About Me
 
-- 🎓 Mathematics student at USTHB.
-- 💻 Developing my Python programming skills.
-- 📊 Interested in data analysis and visualization.
-- 🌌 Passionate about astronomy and astrophysics.
-- 🔭 Exploring mathematical modelling and scientific computing.
+- Mathematics student at USTHB.
+-  Developing my Python programming skills.
+-  Interested in data analysis and visualization.
+-  Passionate about astronomy and astrophysics.
+-  Exploring mathematical modelling and scientific computing.
 
-## 🛠️ Technical Skills
+##  Technical Skills
 
 - **Programming:** Python
 - **Data Analysis:** Excel, Pandas, NumPy
@@ -22,7 +22,7 @@ I'm a mathematics student at the University of Science and Technology Houari Bou
 - **Scientific Tools:** LaTeX, Jupyter Notebook
 - **Other Interests:** Mathematical Modelling, Astronomy
 
-## 🚀 My Projects
+##  My Projects
 
 ### 1. Exoplanet Transit Detection
 Using Python to explore astronomical light-curve data and investigate potential exoplanet transit signals.
@@ -33,7 +33,7 @@ Analyzing sales data using Excel, pivot tables, KPIs, and interactive dashboards
 ### 3. Satellite Orbital Modelling
 Exploring the mathematical modelling and simulation of satellite orbits using Python.
 
-## 🎯 Current Goals
+##  Current Goals
 
 - Improve my Python and data analysis skills.
 - Develop scientific computing projects.
@@ -42,4 +42,4 @@ Exploring the mathematical modelling and simulation of satellite orbits using Py
 
 ---
 
-*Always learning, exploring, and building.* ✨
+*Always learning, exploring, and building.* 
